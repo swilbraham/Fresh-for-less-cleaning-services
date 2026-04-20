@@ -4,45 +4,47 @@ import AnimatedSection from "../AnimatedSection";
 
 const packages = [
   {
-    name: "1 Room",
-    price: 39,
-    subtitle: "per service",
-    description: "Perfect for a single room refresh",
+    name: "Regular Domestic",
+    price: 18,
+    subtitle: "per hour",
+    description: "Weekly, fortnightly or monthly",
     popular: false,
     features: [
-      "Professional deep clean",
-      "Stain pre-treatment",
-      "Deodorising included",
-      "Typically dry in 4-6 hours",
+      "Same cleaner every visit",
+      "Kitchen, bathrooms, living areas",
+      "Dust, vacuum, mop included",
+      "Bring your own / ours products",
+      "Cancel or reschedule anytime",
     ],
   },
   {
-    name: "2 Rooms",
-    price: 59,
-    subtitle: "per service",
-    description: "Our most popular choice",
+    name: "Deep / Spring Clean",
+    price: 25,
+    subtitle: "per hour",
+    description: "Our most popular one-off",
     popular: true,
     features: [
-      "Professional deep clean",
-      "Stain pre-treatment",
-      "Deodorising included",
-      "Typically dry in 4-6 hours",
+      "Top-to-bottom whole home clean",
+      "Skirting boards, doors, frames",
+      "Inside windows & windowsills",
+      "Oven, hob & extractor refresh",
+      "Limescale removal in bathrooms",
       "Priority booking",
     ],
   },
   {
-    name: "3 Rooms",
-    price: 79,
-    subtitle: "per service",
-    description: "Best value for whole-home clean",
+    name: "End of Tenancy",
+    price: 195,
+    subtitle: "from",
+    description: "Deposit-back guarantee",
     popular: false,
     features: [
-      "Professional deep clean",
-      "Stain pre-treatment",
-      "Deodorising included",
-      "Typically dry in 4-6 hours",
-      "Priority booking",
-      "Free hallway clean",
+      "Full property, every surface",
+      "Oven, fridge & appliances",
+      "Inside all cupboards & drawers",
+      "Carpets & upholstery available",
+      "Landlord-approved checklist",
+      "Free re-clean if needed",
     ],
   },
 ];
@@ -95,11 +97,11 @@ export default function Pricing({ onQuoteClick }: { onQuoteClick: () => void }) 
             Simple Pricing
           </span>
           <h2 className="mt-4 text-3xl font-extrabold tracking-tight text-slate-900 sm:text-4xl lg:text-5xl">
-            Affordable Packages. <br className="hidden sm:block" />
-            No Hidden Fees.
+            Honest Prices. <br className="hidden sm:block" />
+            Everything Included.
           </h2>
           <p className="mt-4 text-lg leading-relaxed text-slate-600">
-            Transparent pricing with everything included. Pick the package that suits your home and book today.
+            Transparent pricing with no hidden extras. Pick the package that suits your home or business and book today.
           </p>
         </AnimatedSection>
 
@@ -180,7 +182,7 @@ export default function Pricing({ onQuoteClick }: { onQuoteClick: () => void }) 
         {/* Additional rooms note */}
         <AnimatedSection delay={0.35}>
           <p className="mx-auto mt-10 max-w-2xl text-center text-sm leading-relaxed text-slate-500">
-            Need more rooms? Additional rooms from just &pound;20 each. Commercial quotes available on request.
+            Add on carpet &amp; upholstery, oven, or window cleaning at discounted rates. Commercial, Airbnb and landlord packages available on request.
           </p>
         </AnimatedSection>
 

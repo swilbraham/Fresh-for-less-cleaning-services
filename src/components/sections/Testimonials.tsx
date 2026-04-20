@@ -7,50 +7,50 @@ import AnimatedSection from "../AnimatedSection";
 const testimonials = [
   {
     name: "Sarah M.",
-    role: "Homeowner",
-    location: "3 bedrooms cleaned",
+    role: "Working mum",
+    location: "Weekly domestic clean",
     quote:
-      "I was embarrassed to have people over because of our stained carpets. Fresh For Less completely transformed them — they look like the day we moved in. And the price? Half what the other company quoted us.",
+      "I get my Saturdays back. Our cleaner Anna is absolutely brilliant — the same person every week, and the house is always spotless when I get home. Worth every penny.",
     rating: 5,
   },
   {
     name: "Jennifer T.",
-    role: "Mum of 3",
-    location: "Full home + stairs",
+    role: "Tenant",
+    location: "End of tenancy clean",
     quote:
-      "With three kids and two dogs, our carpets take a beating. The team was so professional and thorough. My allergies have actually improved since the cleaning. I'll never go anywhere else.",
+      "Booked them 2 days before move-out in a panic. They turned the flat around to cleaner than when we moved in. Full deposit back, landlord thrilled. Absolute lifesavers.",
     rating: 5,
   },
   {
     name: "David R.",
     role: "Office Manager",
-    location: "2,500 sq ft office",
+    location: "Commercial contract",
     quote:
-      "We needed our office carpets cleaned on a tight weekend schedule. They arrived exactly when promised and the results were outstanding. Our employees noticed the difference immediately on Monday.",
+      "We switched from a big national agency and couldn't be happier. Same cleaner every visit, clear invoices, responsive on WhatsApp. Our office has never been this tidy.",
     rating: 5,
   },
   {
     name: "Michelle K.",
     role: "Homeowner",
-    location: "Living room + dining room",
+    location: "Spring deep clean",
     quote:
-      "I tried everything to get the red wine stain out of our light carpet. I'd given up. Fresh For Less got it out completely — I couldn't believe it. Truly amazing work.",
+      "Every single surface scrubbed, even behind the sofa and on top of the wardrobes. I didn't know my house could look this good. Booking them every spring from now on.",
     rating: 5,
   },
   {
     name: "Lisa W.",
-    role: "Estate Agent",
-    location: "Pre-sale cleaning",
+    role: "Letting Agent",
+    location: "Multiple properties",
     quote:
-      "I recommend Fresh For Less to all my clients before listing their homes. Clean carpets make a huge impression on buyers, and they always deliver at a price that makes sense.",
+      "I use Fresh For Less for every end-of-tenancy I manage. Reliable, deposit-standard finish, and they liaise with tenants directly so I don't have to chase. Gold standard.",
     rating: 5,
   },
   {
     name: "Robert J.",
     role: "Restaurant Owner",
-    location: "Commercial cleaning",
+    location: "After-hours clean",
     quote:
-      "They handle our restaurant carpet cleaning monthly. Always on time, always excellent, and they work around our busy schedule. The best value in town, hands down.",
+      "They do our restaurant deep clean every month after close. Always on time, always thorough, always within budget. Couldn't run the place without them.",
     rating: 5,
   },
 ];

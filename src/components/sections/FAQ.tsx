@@ -6,44 +6,44 @@ import AnimatedSection from "../AnimatedSection";
 
 const faqs = [
   {
-    question: "How long does carpet cleaning take?",
+    question: "What services do you offer?",
     answer:
-      "Most rooms take 20-30 minutes. A typical 3-bedroom home is done in about 1.5-2 hours.",
+      "Regular weekly/fortnightly domestic cleaning, one-off deep and spring cleans, end of tenancy, after-builders cleans, commercial and office cleaning, Airbnb turnarounds, plus oven, carpet, upholstery and window cleaning as add-ons.",
   },
   {
-    question: "Is it safe for children and pets?",
+    question: "Are your cleaners vetted and insured?",
     answer:
-      "Absolutely. We use eco-friendly, non-toxic cleaning solutions that are completely safe for your family and pets. We recommend keeping pets off the carpet until it\u2019s dry.",
+      "Yes — every cleaner is DBS checked, fully referenced and we carry public liability insurance. You get the same familiar face every visit, not a rota of strangers.",
   },
   {
-    question: "How long until my carpets are dry?",
+    question: "Do you bring your own cleaning products and equipment?",
     answer:
-      "Typically 4-6 hours, depending on ventilation and carpet type. We use powerful extraction that removes 95% of moisture.",
+      "Yes, as standard. We use non-toxic, eco-friendly products that are safe around children and pets. If you prefer we use your own products, just let us know.",
   },
   {
-    question: "What if the stains don\u2019t come out?",
+    question: "How long does a clean take?",
     answer:
-      "We have a very high success rate with stain removal. If we can\u2019t remove a stain, we\u2019ll let you know upfront and you won\u2019t be charged for that area.",
+      "A regular domestic clean is usually 2-4 hours. A deep or spring clean takes 4-8 hours depending on property size. End of tenancy cleans typically take 4-8 hours and are charged as a fixed price.",
   },
   {
-    question: "Do I need to move furniture?",
+    question: "What if I'm not happy with the clean?",
     answer:
-      "We ask that you move small items and breakables. We can work around larger furniture and will move what we can safely.",
+      "Let us know within 24 hours and we'll come back and put it right at no extra charge. We only consider a job done when you're 100% happy with the result.",
   },
   {
     question: "How much does it cost?",
     answer:
-      "Our prices start from \u00a339 for a single room. Check our pricing section for full details, or request a free no-obligation quote.",
+      "Regular domestic cleaning starts from £18 per hour. Deep cleans from £25 per hour. End of tenancy cleans from £195 as a fixed price. Check our pricing section or request a free no-obligation quote.",
   },
   {
     question: "What areas do you cover?",
     answer:
-      "We cover the Wirral, Liverpool, Chester, Warrington, Runcorn, and North Wales. Check our area pages for a full list or contact us to check if we serve your location.",
+      "We cover most of the UK. Get in touch with your postcode and we'll confirm whether a team is available in your area.",
   },
   {
     question: "How do I pay?",
     answer:
-      "We accept card payments, bank transfers, and Klarna (buy now, pay later). You can pay a \u00a320 booking fee to secure your slot, which is deducted from the final amount.",
+      "We accept card payment, bank transfer or cash on the day. For regular clients we invoice monthly by direct debit. No deposit required for one-off cleans.",
   },
 ];
 
@@ -95,7 +95,7 @@ export default function FAQ() {
             Frequently Asked Questions
           </h2>
           <p className="mt-4 text-lg text-slate-600">
-            Everything you need to know about our carpet cleaning services.
+            Everything you need to know about our cleaning services.
             Can&apos;t find your answer? Get in touch and we&apos;ll be happy to
             help.
           </p>

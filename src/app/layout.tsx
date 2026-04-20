@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import { Inter } from "next/font/google";
-import Script from "next/script";
 import "./globals.css";
 
 const inter = Inter({
@@ -10,20 +9,23 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://www.freshforlesscarpetcleaning.co.uk"),
-  title: "Fresh For Less Carpet Cleaning | Professional Carpet & Upholstery Cleaning",
+  metadataBase: new URL("https://www.freshforlesscleaningservices.co.uk"),
+  title: "Fresh For Less Cleaning Services | Domestic, End of Tenancy & Commercial Cleaning",
   description:
-    "Professional carpet and upholstery cleaning services that deliver spotless results at prices you'll love. Trusted by 2,000+ families and businesses across the UK.",
+    "Professional domestic, end of tenancy, deep and commercial cleaning services at prices that won't break the bank. Trusted by 2,000+ households and businesses across the UK.",
   keywords: [
+    "cleaning services",
+    "domestic cleaning",
+    "end of tenancy cleaning",
+    "deep cleaning",
+    "spring cleaning",
+    "after builders cleaning",
+    "commercial cleaning",
+    "office cleaning",
     "carpet cleaning",
-    "upholstery cleaning",
-    "professional cleaning",
-    "deep clean",
-    "stain removal",
-    "affordable carpet cleaning",
-    "carpet cleaner near me",
-    "pet odour removal",
-    "commercial carpet cleaning",
+    "oven cleaning",
+    "window cleaning",
+    "affordable cleaners near me",
   ],
   robots: {
     index: true,
@@ -32,16 +34,16 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     locale: "en_GB",
-    siteName: "Fresh For Less Carpet Cleaning",
-    title: "Fresh For Less Carpet Cleaning | Professional Results, Affordable Prices",
+    siteName: "Fresh For Less Cleaning Services",
+    title: "Fresh For Less Cleaning Services | Professional Results, Affordable Prices",
     description:
-      "Professional carpet and upholstery cleaning trusted by 2,000+ families. Free no-obligation quotes, eco-friendly products, 100% satisfaction guarantee.",
+      "Professional cleaning trusted by 2,000+ households & businesses. Free no-obligation quotes, vetted cleaners, 100% satisfaction guarantee.",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Fresh For Less Carpet Cleaning",
+    title: "Fresh For Less Cleaning Services",
     description:
-      "Professional carpet cleaning at affordable prices. Free quotes, eco-friendly products, 100% satisfaction guarantee. Call 0330 043 4811.",
+      "Professional cleaning at affordable prices. Free quotes, vetted cleaners, 100% satisfaction guarantee. Call 0330 043 4811.",
   },
 };
 
@@ -49,12 +51,12 @@ const jsonLd = {
   "@context": "https://schema.org",
   "@type": "LocalBusiness",
   additionalType: "https://schema.org/ProfessionalService",
-  name: "Fresh For Less Carpet Cleaning",
+  name: "Fresh For Less Cleaning Services",
   description:
-    "Professional carpet and upholstery cleaning services delivering spotless results at affordable prices.",
+    "Professional domestic, end of tenancy, deep and commercial cleaning services delivering sparkling results at affordable prices.",
   telephone: "0330 043 4811",
-  email: "info@freshforlesscarpetcleaning.co.uk",
-  url: "https://www.freshforlesscarpetcleaning.co.uk",
+  email: "info@freshforlesscleaningservices.co.uk",
+  url: "https://www.freshforlesscleaningservices.co.uk",
   priceRange: "£",
   openingHoursSpecification: {
     "@type": "OpeningHoursSpecification",
@@ -80,11 +82,13 @@ const jsonLd = {
     "@type": "OfferCatalog",
     name: "Cleaning Services",
     itemListElement: [
-      { "@type": "Offer", itemOffered: { "@type": "Service", name: "Carpet Cleaning" } },
-      { "@type": "Offer", itemOffered: { "@type": "Service", name: "Upholstery Cleaning" } },
-      { "@type": "Offer", itemOffered: { "@type": "Service", name: "Stain Removal" } },
-      { "@type": "Offer", itemOffered: { "@type": "Service", name: "Commercial Cleaning" } },
-      { "@type": "Offer", itemOffered: { "@type": "Service", name: "Pet Odour Treatment" } },
+      { "@type": "Offer", itemOffered: { "@type": "Service", name: "Domestic Cleaning" } },
+      { "@type": "Offer", itemOffered: { "@type": "Service", name: "End of Tenancy Cleaning" } },
+      { "@type": "Offer", itemOffered: { "@type": "Service", name: "Deep / Spring Cleaning" } },
+      { "@type": "Offer", itemOffered: { "@type": "Service", name: "After Builders Cleaning" } },
+      { "@type": "Offer", itemOffered: { "@type": "Service", name: "Commercial & Office Cleaning" } },
+      { "@type": "Offer", itemOffered: { "@type": "Service", name: "Carpet & Upholstery Cleaning" } },
+      { "@type": "Offer", itemOffered: { "@type": "Service", name: "Oven Cleaning" } },
     ],
   },
 };
@@ -96,43 +100,12 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en-GB" className={inter.variable}>
-      <head>
-        <Script id="meta-pixel" strategy="afterInteractive">
-          {`!function(f,b,e,v,n,t,s)
-{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
-n.callMethod.apply(n,arguments):n.queue.push(arguments)};
-if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
-n.queue=[];t=b.createElement(e);t.async=!0;
-t.src=v;s=b.getElementsByTagName(e)[0];
-s.parentNode.insertBefore(t,s)}(window, document,'script',
-'https://connect.facebook.net/en_US/fbevents.js');
-fbq('init', '613073519035884');
-fbq('track', 'PageView');`}
-        </Script>
-        <noscript>
-          <img height="1" width="1" style={{ display: 'none' }}
-            src="https://www.facebook.com/tr?id=613073519035884&ev=PageView&noscript=1"
-          />
-        </noscript>
-      </head>
       <body className="font-sans">
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
         />
         {children}
-        <Script
-          src="https://cleanerbot-kappa.vercel.app/embed.js"
-          data-tenant-id="cmmlqnyuy0000ky04u1rgt7kb"
-          strategy="afterInteractive"
-        />
-        <Script id="cleanerbot-listener" strategy="afterInteractive">
-          {`window.addEventListener("message", function(e) {
-            if (e.data && e.data.type === "cleanerbot:quote-submitted") {
-              setTimeout(function() { window.history.back(); }, 3500);
-            }
-          });`}
-        </Script>
       </body>
     </html>
   );

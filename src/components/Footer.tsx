@@ -8,18 +8,18 @@ export default function Footer() {
             <div className="flex items-center gap-2">
               <img
                 src="/images/logo.png"
-                alt="Fresh For Less Carpet Cleaning"
+                alt="Fresh For Less Cleaning Services"
                 className="h-12 w-12 rounded-full object-contain"
               />
               <div>
                 <span className="text-lg font-bold text-white">Fresh For Less</span>
                 <span className="block text-[10px] font-medium uppercase tracking-widest text-primary-400">
-                  Carpet Cleaning
+                  Cleaning Services
                 </span>
               </div>
             </div>
             <p className="mt-4 text-sm leading-relaxed text-slate-400">
-              Professional carpet and upholstery cleaning that delivers spotless results at prices you&apos;ll love.
+              Professional domestic, end of tenancy, deep and commercial cleaning that delivers sparkling results at prices you&apos;ll love.
             </p>
             {/* Trust badges */}
             <div className="mt-5 flex flex-wrap gap-2">
@@ -39,16 +39,17 @@ export default function Footer() {
             <h4 className="text-sm font-semibold uppercase tracking-wider text-slate-300">Services</h4>
             <ul className="mt-4 space-y-3">
               {[
-                { name: "Carpet Cleaning", slug: "carpet-cleaning" },
-                { name: "Upholstery Cleaning", slug: "upholstery-cleaning" },
-                { name: "Stain Removal", slug: "stain-removal" },
-                { name: "Commercial Cleaning", slug: "commercial-cleaning" },
-                { name: "End of Tenancy", slug: "end-of-tenancy" },
-                { name: "Pet Odour Treatment", slug: "pet-odour-treatment" },
-                { name: "Hard Floor Cleaning", slug: "hard-floor-cleaning" },
-              ].map((s) => (
-                <li key={s.slug}>
-                  <a href={`/services/${s.slug}`} className="text-sm text-slate-400 hover:text-white transition-colors">{s.name}</a>
+                "Domestic Cleaning",
+                "End of Tenancy",
+                "Deep / Spring Cleans",
+                "After Builders Cleans",
+                "Commercial & Office",
+                "Carpet & Upholstery",
+                "Oven Cleaning",
+                "Window Cleaning",
+              ].map((name) => (
+                <li key={name}>
+                  <span className="text-sm text-slate-400">{name}</span>
                 </li>
               ))}
             </ul>
@@ -64,7 +65,6 @@ export default function Footer() {
                 { label: "Reviews", href: "#testimonials" },
                 { label: "FAQ", href: "#faq" },
                 { label: "About Us", href: "#about" },
-                { label: "Pay Online", href: "/pay/" },
               ].map((link) => (
                 <li key={link.label}>
                   <a href={link.href} className="text-sm text-slate-400 hover:text-white transition-colors">
@@ -88,11 +88,11 @@ export default function Footer() {
                 </a>
               </li>
               <li>
-                <a href="mailto:info@freshforlesscarpetcleaning.co.uk" className="flex items-center gap-2 text-sm text-slate-400 hover:text-white transition-colors">
+                <a href="mailto:info@freshforlesscleaningservices.co.uk" className="flex items-center gap-2 text-sm text-slate-400 hover:text-white transition-colors">
                   <svg className="h-4 w-4 text-primary-400" fill="none" viewBox="0 0 24 24" strokeWidth={2} stroke="currentColor">
                     <path strokeLinecap="round" strokeLinejoin="round" d="M21.75 6.75v10.5a2.25 2.25 0 0 1-2.25 2.25h-15a2.25 2.25 0 0 1-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0 0 19.5 4.5h-15a2.25 2.25 0 0 0-2.25 2.25m19.5 0v.243a2.25 2.25 0 0 1-1.07 1.916l-7.5 4.615a2.25 2.25 0 0 1-2.36 0L3.32 8.91a2.25 2.25 0 0 1-1.07-1.916V6.75" />
                   </svg>
-                  info@freshforlesscarpetcleaning.co.uk
+                  info@freshforlesscleaningservices.co.uk
                 </a>
               </li>
               <li className="flex items-center gap-2 text-sm text-slate-400">
@@ -101,21 +101,13 @@ export default function Footer() {
                 </svg>
                 Mon-Sun: 7am - 7pm
               </li>
-              <li>
-                <a href="/pay/" className="flex items-center gap-2 text-sm text-accent-400 hover:text-accent-300 transition-colors font-medium">
-                  <svg className="h-4 w-4" fill="none" viewBox="0 0 24 24" strokeWidth={2} stroke="currentColor">
-                    <path strokeLinecap="round" strokeLinejoin="round" d="M2.25 8.25h19.5M2.25 9h19.5m-16.5 5.25h6m-6 2.25h3m-3.75 3h15a2.25 2.25 0 0 0 2.25-2.25V6.75A2.25 2.25 0 0 0 19.5 4.5h-15a2.25 2.25 0 0 0-2.25 2.25v10.5A2.25 2.25 0 0 0 4.5 19.5Z" />
-                  </svg>
-                  Pay Online
-                </a>
-              </li>
             </ul>
           </div>
         </div>
 
         <div className="mt-12 border-t border-slate-800 pt-8 text-center">
           <p className="text-sm text-slate-500">
-            &copy; {new Date().getFullYear()} Fresh For Less Carpet Cleaning. All rights reserved.
+            &copy; {new Date().getFullYear()} Fresh For Less Cleaning Services. All rights reserved.
           </p>
         </div>
       </div>

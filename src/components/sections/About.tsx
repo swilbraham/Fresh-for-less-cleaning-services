@@ -49,7 +49,7 @@ export default function About() {
               <div className="mb-6 overflow-hidden rounded-2xl shadow-lg">
                 <img
                   src="/images/about-cleaner.jpg"
-                  alt="Professional carpet cleaning in action"
+                  alt="Professional cleaner hard at work"
                   className="h-56 w-full object-cover sm:h-64"
                 />
               </div>
@@ -110,19 +110,19 @@ export default function About() {
               About Us
             </span>
             <h2 className="mt-4 text-3xl font-extrabold tracking-tight text-slate-900 sm:text-4xl">
-              A Local Team That Cares About Your Home
+              A Local Team That Cares About Every Clean
             </h2>
             <p className="mt-6 text-base leading-relaxed text-slate-600">
-              Fresh For Less was founded on a simple belief: everyone deserves clean, healthy carpets — and no one should have to pay a fortune for it. We&apos;re a locally owned and operated team of certified professionals who treat every home like our own.
+              Fresh For Less was founded on a simple belief: everyone deserves a clean home, workplace or rental property — and nobody should have to pay franchise prices for it. We&apos;re a locally owned and operated team of trained, trusted cleaners who treat every job like it was our own.
             </p>
             <p className="mt-4 text-base leading-relaxed text-slate-600">
-              With over a decade of experience and thousands of satisfied customers, we&apos;ve built our reputation on honest pricing, reliable service, and results that speak for themselves. Our technicians are background-checked, fully insured, and trained in the latest cleaning technologies.
+              With over a decade of experience and thousands of satisfied customers, we&apos;ve built our reputation on honest pricing, reliable service, and results that speak for themselves. Every cleaner is DBS checked, fully insured, trained to our standards and matched to you — the same familiar face every visit.
             </p>
             <div className="mt-8 flex flex-wrap gap-4">
               {[
                 "Family-owned & operated",
-                "Eco-friendly solutions",
-                "Background-checked crew",
+                "Eco-friendly products",
+                "DBS-checked cleaners",
                 "Same-week scheduling",
               ].map((item) => (
                 <span
