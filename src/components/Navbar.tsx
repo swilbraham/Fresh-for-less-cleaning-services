@@ -4,6 +4,9 @@ import { useState, useEffect } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 
 const navLinks = [
+  // An absolute path so it works from the marketplace pages too, where the
+  // anchors below have nothing to scroll to.
+  { label: "Book Online", href: "/book" },
   { label: "Services", href: "#services" },
   { label: "Pricing", href: "#pricing" },
   { label: "How It Works", href: "#process" },

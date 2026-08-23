@@ -39,3 +39,10 @@ next-env.d.ts
 start-dev.ps1
 verify-build.ps1
 .claude/
+
+# Local marketplace database (PGlite)
+.data/
+# Real secrets never get committed; the template does.
+.env*
+!.env.example
+.vercel

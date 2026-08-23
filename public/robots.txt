@@ -1,4 +1,12 @@
 User-agent: *
 Allow: /
+Disallow: /admin
+Disallow: /booking/
+Disallow: /book/confirmed/
+Disallow: /pro/dashboard
+Disallow: /pro/coverage
+Disallow: /pro/history
+Disallow: /pro/invoices
+Disallow: /pro/reset
 
 Sitemap: https://www.freshforlesscleaningservices.co.uk/sitemap.xml
